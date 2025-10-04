@@ -1,5 +1,11 @@
 ![Aseprite Importer](https://raw.githubusercontent.com/kesera2/aceprite-importer/main/aseprite-importer-logo.gif)
 
+<div align="right">
+
+[English](Home) | [日本語](Home-ja)
+
+</div>
+
 # Aseprite Importer Wiki
 
 Welcome to the Aseprite Importer documentation!

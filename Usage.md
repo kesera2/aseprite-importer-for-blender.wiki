@@ -1,3 +1,9 @@
+<div align="right">
+
+[English](Usage) | [日本語](Usage-ja)
+
+</div>
+
 # Usage Guide
 
 ## Basic Usage

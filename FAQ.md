@@ -1,3 +1,9 @@
+<div align="right">
+
+[English](FAQ) | [日本語](FAQ-ja)
+
+</div>
+
 # Frequently Asked Questions
 
 ## General

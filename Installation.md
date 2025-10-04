@@ -1,3 +1,9 @@
+<div align="right">
+
+[English](Installation) | [日本語](Installation-ja)
+
+</div>
+
 # Installation Guide
 
 ## Prerequisites
