@@ -35,6 +35,8 @@
    - macOS: `/Applications/Aseprite.app/Contents/MacOS/aseprite`
    - Linux: `/usr/bin/aseprite` または `~/.steam/steam/steamapps/common/Aseprite/aseprite`
 
+![プリファレンス](aseprite-importer-for-blender-preference.png)
+
 ### 4. オプション設定
 
 - **Solidifyモディファイアを追加**: 自動Solidifyモディファイアの有効/無効（デフォルト: 有効）

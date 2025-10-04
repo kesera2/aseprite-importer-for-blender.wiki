@@ -35,6 +35,8 @@ Download the latest `aseprite-importer.zip` from the [Releases page](https://git
    - macOS: `/Applications/Aseprite.app/Contents/MacOS/aseprite`
    - Linux: `/usr/bin/aseprite` or `~/.steam/steam/steamapps/common/Aseprite/aseprite`
 
+![Preferences](aseprite-importer-for-blender-preference.png)
+
 ### 4. Optional Settings
 
 - **Add Solidify Modifier**: Enable/disable automatic Solidify modifier (default: enabled)
