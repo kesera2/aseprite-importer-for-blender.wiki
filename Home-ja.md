@@ -1,4 +1,4 @@
-![Aseprite Importer](https://raw.githubusercontent.com/kesera2/aceprite-importer/main/aseprite-importer-logo.gif)
+![Aseprite Importer](https://raw.githubusercontent.com/kesera2/aseprite-importer-for-blender/main/aseprite-importer-logo.gif)
 
 <div align="right">
 
@@ -6,9 +6,9 @@
 
 </div>
 
-# Aseprite Importer Wiki
+# Aseprite Importer for Blender Wiki
 
-Aseprite Importerのドキュメントへようこそ！
+Aseprite Importer for Blenderのドキュメントへようこそ！
 
 ## 📚 ドキュメント
 
