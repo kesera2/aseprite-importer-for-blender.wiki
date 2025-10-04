@@ -1,3 +1,5 @@
+![Aseprite Importer](https://raw.githubusercontent.com/kesera2/aceprite-importer/main/aseprite-importer-logo.gif)
+
 # Aseprite Importer Wiki
 
 Welcome to the Aseprite Importer documentation!
